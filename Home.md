@@ -3,11 +3,11 @@
 
 
 
+<br>
+<br>
+<br>
+<br>
 
-<br>
-<br>
-<br>
-<br>
 
 ### 👾 You will start with some items to help you in your adventure.
 
