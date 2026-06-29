@@ -1,8 +1,13 @@
-  ![alt](https://raw.githubusercontent.com/duckpixeloficial/zombies4test_reload/refs/heads/main/zombie4test.png)
+## Welcome to the official Zombies4test wiki!
+![alt](https://raw.githubusercontent.com/duckpixeloficial/zombies4test_reload/refs/heads/main/zombie4test.png)
 
 
-# GETTING STARTED
 
+
+<br>
+<br>
+<br>
+<br>
 
 ### 👾 You will start with some items to help you in your adventure.
 
