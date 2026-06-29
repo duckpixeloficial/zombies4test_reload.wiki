@@ -15,7 +15,7 @@
 
 ### 👾 Become strong before the zombie invasion that occurs every 7 days (Still in testing).
 
-### 👾 Zombies4test is a mod focused on PvE and exploration, but you can create decorative items and blocks to build whatever you want in your survival world. Check out the [recipes](https://codeberg.org/pixelzone/zombies4test_reload/src/branch/main/zwiki/Recipes.md) here.
+### 👾 Zombies4test is a mod focused on PvE and exploration, but you can create decorative items and blocks to build whatever you want in your survival world. Check out the [recipes](https://github.com/duckpixeloficial/zombies4test_reload/wiki/Recipes) here.
 
 
 
