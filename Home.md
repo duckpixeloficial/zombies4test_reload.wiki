@@ -1,4 +1,6 @@
-Welcome to the zombies4test_reload wiki!
+  ![alt](https://raw.githubusercontent.com/duckpixeloficial/zombies4test_reload/refs/heads/main/zombie4test.png)
+
+
 # GETTING STARTED
 
 
